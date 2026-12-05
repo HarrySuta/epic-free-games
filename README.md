@@ -1,8 +1,8 @@
 # Epic-Games
 
-每周自动查 Epic 限免（本周在送 + 下周预告），生成带封面图和领取链接的 HTML 邮件发到你邮箱。配一个每周定时任务就够了。
+每周自动查询 Epic 限免（本周在送 + 下周预告），生成带封面图和领取链接的 HTML 邮件发送至邮箱。配合每周一次的定时任务自动执行。
 
-邮件效果：![邮件预览](img/main.jpg)
+邮件示例：![邮件预览](img/main.jpg)
 
 ## 快速开始
 
@@ -10,7 +10,7 @@
 pip install requests
 ```
 
-1. 把 `config.json` 复制一份改名为 `config2.json`，填入 SMTP。代码只认 `config2.json` 这个文件名，只改 config.json 不会生效：
+1. 复制 `config.json` 为 `config2.json` 并填入 SMTP 配置。程序仅读取 `config2.json`：
 
 ```json
 {
